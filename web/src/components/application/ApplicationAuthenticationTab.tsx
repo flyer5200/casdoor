@@ -63,7 +63,6 @@ export function ApplicationAuthenticationTab({application, updateField}: Applica
           checked={!!application.enableExclusiveSignin}
           onCheckedChange={(v) => updateField("enableExclusiveSignin", v)}
         />
-        {application.enableExclusiveSignin ? <EditionNotice /> : null}
       </FormRow>
       {application.enableExclusiveSignin ? (
         <FormRow labelKey="application:Max sessions">

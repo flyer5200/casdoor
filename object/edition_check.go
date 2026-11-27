@@ -50,9 +50,6 @@ func CheckApplicationEdition(application *Application) error {
 	if edition.Has(edition.Commercial) {
 		return nil
 	}
-	if application.EnableExclusiveSignin {
-		return edition.Require(edition.Commercial, edition.FeatureExclusiveSignin)
-	}
 	if application.InactiveTimeoutMinutes > 0 {
 		return edition.Require(edition.Commercial, edition.FeatureInactiveTimeout)
 	}

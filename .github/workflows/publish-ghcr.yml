@@ -3,7 +3,7 @@ name: Publish Casdoor image to GHCR
 on:
   push:
     tags:
-      - 'image-v*'
+      - 'v*-qts'
 
 permissions:
   contents: read
@@ -24,8 +24,8 @@ jobs:
         id: image
         shell: bash
         run: |
-          tag="${GITHUB_REF_NAME#image-}"
-          if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(\.[0-9]+)?(-[A-Za-z0-9_.-]+)?$ || ${#tag} -gt 128 ]]; then
+          tag="$GITHUB_REF_NAME"
+          if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(\.[0-9]+)?-qts$ || ${#tag} -gt 128 ]]; then
             echo "::error::Invalid image release tag: $GITHUB_REF_NAME"
             exit 1
           fi

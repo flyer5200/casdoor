@@ -44,8 +44,8 @@ const marketplace = (query: string): FeatureStop => ({path: `/marketplace?${quer
 
 export const EditionFeatures: EditionFeature[] = [
   // the commercial edition
-  {id: "exclusive-signin", edition: "Commercial", category: "edition:Sign-in and sessions", name: "edition:Exclusive sign-in", description: "edition:Exclusive sign-in - Description",
-    stop: app("authentication", "application:Authentication", "application:Enable exclusive signin")},
+  {id: "exclusive-signin", edition: "Commercial", category: "edition:Sign-in and sessions", name: "organization:Enable exclusive signin across applications", description: "edition:Exclusive sign-in - Description",
+    stop: org("basic", "application:Basic", "organization:Enable exclusive signin across applications")},
   {id: "inactive-timeout", edition: "Commercial", category: "edition:Sign-in and sessions", name: "edition:Idle timeout", description: "edition:Idle timeout - Description",
     stop: org("security", "application:Security", "organization:Inactive timeout minutes")},
   {id: "disable-inactive", edition: "Commercial", category: "edition:Sign-in and sessions", name: "edition:Disable inactive accounts", description: "edition:Disable inactive accounts - Description",

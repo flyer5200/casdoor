@@ -469,7 +469,7 @@
     "Enterprise - Summary": "Pour les administrations, la finance, l'éducation et les grandes organisations soumises à la conformité MLPS et cryptographique : algorithmes SM chinois, séparation des trois administrateurs, journaux d'audit infalsifiables, séparation des tâches, rapports de conformité et connexions aux systèmes d'entreprise, avec un support dédié 24/7.",
     "Enterprise connections": "Connexions d'entreprise",
     "Exclusive sign-in": "Connexion exclusive",
-    "Exclusive sign-in - Description": "Se connecter sur un nouvel appareil déconnecte le compte partout ailleurs, par application ou pour toute l'organisation.",
+    "Exclusive sign-in - Description": "Limite le nombre de sessions actives par compte dans toutes les applications de l’organisation.",
     "Go to its page": "Aller à sa page",
     "Governance and compliance": "Gouvernance et conformité",
     "Government and office sign-in": "Connexion via les plateformes administratives et bureautiques",

@@ -471,7 +471,7 @@
     "Enterprise - Summary": "面向需要等保和密评合规的政企、金融、教育和大型组织：国密算法、三员分立、审计日志防篡改、职责分离、合规报告和企业系统对接，含 7×24 专属支持。",
     "Enterprise connections": "企业系统对接",
     "Exclusive sign-in": "互斥登录",
-    "Exclusive sign-in - Description": "同一账号在新设备登录后，其他地方的登录自动失效，可按应用或整个组织开启。",
+    "Exclusive sign-in - Description": "限制同一账号在组织内所有应用中可同时保留的会话数。",
     "Go to its page": "去它所在的页面",
     "Governance and compliance": "治理与合规",
     "Government and office sign-in": "政务和办公平台登录",

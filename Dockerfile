@@ -20,6 +20,8 @@ RUN go mod download
 COPY . .
 
 RUN go test -v -run TestGetVersionInfo ./util/system_test.go ./util/system.go ./util/variable.go
+ARG TARGETOS
+ARG TARGETARCH
 RUN ./build.sh
 
 FROM alpine:latest AS STANDARD

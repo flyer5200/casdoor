@@ -501,7 +501,7 @@
     "Enterprise - Summary": "For government, finance, education and large organizations that need MLPS and cryptography compliance: Chinese SM algorithms, three-admin separation, tamper-proof audit records, separation of duties, compliance reports and enterprise connections, with 24/7 dedicated support.",
     "Enterprise connections": "Enterprise connections",
     "Exclusive sign-in": "Exclusive sign-in",
-    "Exclusive sign-in - Description": "Signing in on a new device signs the account out everywhere else, per application or across the organization.",
+    "Exclusive sign-in - Description": "Limit the number of active sessions per account across all applications in the organization.",
     "Go to its page": "Go to its page",
     "Governance and compliance": "Governance and compliance",
     "Government and office sign-in": "Government and office sign-in",

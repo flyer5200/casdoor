@@ -469,7 +469,7 @@
     "Enterprise - Summary": "等級保護と暗号評価への準拠が必要な政府、金融、教育、大規模組織向け：中国 SM 暗号、三権分立の管理者、改ざん防止の監査ログ、職務分掌、コンプライアンスレポート、企業システム連携。24時間365日の専任サポート付き。",
     "Enterprise connections": "企業システム連携",
     "Exclusive sign-in": "排他的サインイン",
-    "Exclusive sign-in - Description": "新しい端末でサインインすると、他の場所のセッションは無効になります。アプリ単位または組織全体で有効化できます。",
+    "Exclusive sign-in - Description": "組織内のすべてのアプリケーションを対象に、アカウントごとのアクティブセッション数を制限します。",
     "Go to its page": "そのページへ移動",
     "Governance and compliance": "ガバナンスとコンプライアンス",
     "Government and office sign-in": "行政とオフィス基盤でのサインイン",
